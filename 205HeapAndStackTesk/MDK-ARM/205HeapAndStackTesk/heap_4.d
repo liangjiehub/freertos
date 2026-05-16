@@ -1,0 +1,13 @@
+205heapandstacktesk\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c
+205heapandstacktesk\heap_4.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\stdlib.h
+205heapandstacktesk\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+205heapandstacktesk\heap_4.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\stddef.h
+205heapandstacktesk\heap_4.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\stdint.h
+205heapandstacktesk\heap_4.o: ../Core/Inc/FreeRTOSConfig.h
+205heapandstacktesk\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+205heapandstacktesk\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+205heapandstacktesk\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+205heapandstacktesk\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+205heapandstacktesk\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+205heapandstacktesk\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+205heapandstacktesk\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

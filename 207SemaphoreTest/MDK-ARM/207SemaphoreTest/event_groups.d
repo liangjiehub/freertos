@@ -1,0 +1,15 @@
+207semaphoretest\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/event_groups.c
+207semaphoretest\event_groups.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\stdlib.h
+207semaphoretest\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+207semaphoretest\event_groups.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\stddef.h
+207semaphoretest\event_groups.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\stdint.h
+207semaphoretest\event_groups.o: ../Core/Inc/FreeRTOSConfig.h
+207semaphoretest\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+207semaphoretest\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+207semaphoretest\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+207semaphoretest\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+207semaphoretest\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+207semaphoretest\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+207semaphoretest\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+207semaphoretest\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+207semaphoretest\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h

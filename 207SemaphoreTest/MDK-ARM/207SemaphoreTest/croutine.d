@@ -1,0 +1,14 @@
+207semaphoretest\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/croutine.c
+207semaphoretest\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+207semaphoretest\croutine.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\stddef.h
+207semaphoretest\croutine.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\stdint.h
+207semaphoretest\croutine.o: ../Core/Inc/FreeRTOSConfig.h
+207semaphoretest\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+207semaphoretest\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+207semaphoretest\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+207semaphoretest\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+207semaphoretest\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+207semaphoretest\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+207semaphoretest\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+207semaphoretest\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h
+207semaphoretest\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

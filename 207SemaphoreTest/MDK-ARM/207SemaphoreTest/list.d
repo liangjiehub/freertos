@@ -1,0 +1,12 @@
+207semaphoretest\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/list.c
+207semaphoretest\list.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\stdlib.h
+207semaphoretest\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+207semaphoretest\list.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\stddef.h
+207semaphoretest\list.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\stdint.h
+207semaphoretest\list.o: ../Core/Inc/FreeRTOSConfig.h
+207semaphoretest\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+207semaphoretest\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+207semaphoretest\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+207semaphoretest\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+207semaphoretest\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+207semaphoretest\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

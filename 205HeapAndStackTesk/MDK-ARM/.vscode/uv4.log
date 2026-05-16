@@ -1,0 +1,23 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin'
+Build target '205HeapAndStackTesk'
+compiling user_task.c...
+..\User\user_task.h(5): warning:  #1295-D: Deprecated declaration func1 - give arg types
+  void func1();
+..\User\user_task.h(6): warning:  #1295-D: Deprecated declaration func2 - give arg types
+  void func2();
+..\User\user_task.c(15): warning:  #177-D: variable "arr"  was declared but never referenced
+  	uint8_t arr[50 * 4] = {0};
+..\User\user_task.c(19): warning:  #177-D: variable "arr"  was declared but never referenced
+  	uint8_t arr[50 * 4] = {0};
+..\User\user_task.c(39): warning:  #870-D: invalid multibyte character sequence
+  	printf("任务状�?                      : %d\r\n", TaskStatus.eCurrentState);
+..\User\user_task.c(40): warning:  #870-D: invalid multibyte character sequence
+  	printf("任务当前优先�?                : %d\r\n", (int)TaskStatus.uxCurrentPriority);
+..\User\user_task.c(28): warning:  #177-D: variable "aucTaskName"  was declared but never referenced
+  	uint8_t aucTaskName[16];
+..\User\user_task.c: 7 warnings, 0 errors
+linking...
+Program Size: Code=16172 RO-data=628 RW-data=196 ZI-data=8388  
+FromELF: creating hex file...
+"205HeapAndStackTesk\205HeapAndStackTesk.axf" - 0 Error(s), 7 Warning(s).
+Build Time Elapsed:  00:00:01

@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"203noostest\startup_stm32f103xb.o"
+"203noostest\task.o"
+"203noostest\main.o"
+"203noostest\stm32f1xx_it.o"
+"203noostest\stm32f1xx_hal_msp.o"
+"203noostest\stm32f1xx_hal_gpio_ex.o"
+"203noostest\stm32f1xx_hal_tim.o"
+"203noostest\stm32f1xx_hal_tim_ex.o"
+"203noostest\stm32f1xx_hal.o"
+"203noostest\stm32f1xx_hal_rcc.o"
+"203noostest\stm32f1xx_hal_rcc_ex.o"
+"203noostest\stm32f1xx_hal_gpio.o"
+"203noostest\stm32f1xx_hal_dma.o"
+"203noostest\stm32f1xx_hal_cortex.o"
+"203noostest\stm32f1xx_hal_pwr.o"
+"203noostest\stm32f1xx_hal_flash.o"
+"203noostest\stm32f1xx_hal_flash_ex.o"
+"203noostest\stm32f1xx_hal_exti.o"
+"203noostest\stm32f1xx_hal_uart.o"
+"203noostest\system_stm32f1xx.o"
+--strict --scatter "203NoOsTest\203NoOsTest.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "203NoOsTest.map" -o 203NoOsTest\203NoOsTest.axf

@@ -1,0 +1,15 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin'
+Build target '204ScheduleTest'
+compiling user_task.c...
+..\User\user_task.h(4): warning:  #1295-D: Deprecated declaration vTask01 - give arg types
+  void vTask01();
+..\User\user_task.h(5): warning:  #1295-D: Deprecated declaration vTask02 - give arg types
+  void vTask02(); 
+..\User\user_task.h(6): warning:  #1295-D: Deprecated declaration vTask03 - give arg types
+  void vTask03();
+..\User\user_task.c: 3 warnings, 0 errors
+linking...
+Program Size: Code=14664 RO-data=516 RW-data=188 ZI-data=8388  
+FromELF: creating hex file...
+"204ScheduleTest\204ScheduleTest.axf" - 0 Error(s), 3 Warning(s).
+Build Time Elapsed:  00:00:01

@@ -1,0 +1,12 @@
+203noostest\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/list.c
+203noostest\list.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\stdlib.h
+203noostest\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+203noostest\list.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\stddef.h
+203noostest\list.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\stdint.h
+203noostest\list.o: ../Core/Inc/FreeRTOSConfig.h
+203noostest\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+203noostest\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+203noostest\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+203noostest\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+203noostest\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+203noostest\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

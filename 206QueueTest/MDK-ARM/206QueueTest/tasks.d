@@ -1,0 +1,16 @@
+206queuetest\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/tasks.c
+206queuetest\tasks.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\stdlib.h
+206queuetest\tasks.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\string.h
+206queuetest\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+206queuetest\tasks.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\stddef.h
+206queuetest\tasks.o: D:\APP\Keil_5\ARM\ARM_Compilier_5.06u7\Bin\..\include\stdint.h
+206queuetest\tasks.o: ../Core/Inc/FreeRTOSConfig.h
+206queuetest\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+206queuetest\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+206queuetest\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+206queuetest\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+206queuetest\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+206queuetest\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+206queuetest\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+206queuetest\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+206queuetest\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/stack_macros.h
